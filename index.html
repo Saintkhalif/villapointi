@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villapoint International Group | Architectural Design, Real Estate & Project Management</title>
+    <meta name="description" content="Villapoint International Group offers premium Architectural Design Services, Real Estate solutions, and Project Management in Kenya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-logo">
+            <img src="assets/images/logo.png" alt="Villapoint International Group">
+        </div>
+    </div>
+
+    <!-- Top Info Bar -->
+    <div id="top-info-bar">
+        <div class="container">
+            <div class="info-content">
+                <span class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+2547 21 401 127</span>
+                </span>
+                <span class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@villapointinternational.com</span>
+                </span>
+                <span class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Mon - Fri: 09.00 am - 5.00 pm</span>
+                </span>
+            </div>
+            <div class="mobile-info-toggle">
+                <i class="fas fa-info-circle"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="index.html">
+                        <img src="assets/images/logo.png" alt="Villapoint International Group">
+                    </a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                        <li class="nav-item"><a href="designs.html" class="nav-link">Designs</a></li>
+                        <li class="nav-item"><a href="real-estate.html" class="nav-link">Real Estate</a></li>
+                        <li class="nav-item"><a href="project-management.html" class="nav-link">Project Management</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="nav-actions">
+                    <button class="search-btn" id="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="account-btn" id="account-btn">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-carousel" id="hero-carousel">
+            <div class="carousel-slides">
+                <div class="slide active">
+                    <div class="slide-image" style="background-image: url('assets/images/hero1.jpg');"></div>
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <div class="service-tags">
+                            <span class="tag">Designs</span>
+                            <span class="tag">Real Estate</span>
+                            <span class="tag">Project Mgmt</span>
+                        </div>
+                        <h1 class="slide-title">Exceptional turn-key services</h1>
+                        <p class="slide-description">Creating exceptional spaces that inspire and transform the way we live</p>
+                        <a href="designs.html" class="btn btn-primary">Explore Designs</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-image" style="background-image: url('assets/images/hero2.jpg');"></div>
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <div class="service-tags">
+                            <span class="tag">Designs</span>
+                            <span class="tag">Real Estate</span>
+                            <span class="tag">Project Mgmt</span>
+                        </div>
+                        <h1 class="slide-title">Exclusive Real Estate Solutions</h1>
+                        <p class="slide-description">Find your dream property with our premium real estate services in prime locations</p>
+                        <a href="real-estate.html" class="btn btn-primary">View Properties</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-image" style="background-image: url('assets/images/hero3.jpg');"></div>
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <div class="service-tags">
+                            <span class="tag">Designs</span>
+                            <span class="tag">Real Estate</span>
+                            <span class="tag">Project Mgmt</span>
+                        </div>
+                        <h1 class="slide-title">Professional Project Management</h1>
+                        <p class="slide-description">From concept to completion, we deliver excellence on time and within budget</p>
+                        <a href="project-management.html" class="btn btn-primary">Our Services</a>
+                    </div>
+                </div>
+               
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-prev" id="carousel-prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-next" id="carousel-next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="carousel-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+                <span class="indicator" data-slide="3"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive solutions for all your architectural and construction needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('assets/images/caesar/2.jpg');">
+                        <div class="service-overlay"></div>
+                        <div class="service-icon">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Architectural Designs</h3>
+                        <p class="service-description">Custom architectural designs tailored to your vision and requirements with innovative solutions.</p>
+                        <div class="service-features">
+                            <span class="feature">3D Visualization</span>
+                            <span class="feature">Custom Plans</span>
+                            <span class="feature">Sustainable Design</span>
+                        </div>
+                        <a href="designs.html" class="service-link">
+                            Explore Designs <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('assets/images/property/amilia-1200x600.webp');">
+                        <div class="service-overlay"></div>
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Real Estate</h3>
+                        <p class="service-description">Premium properties and real estate investment opportunities in prime locations across Kenya.</p>
+                        <div class="service-features">
+                            <span class="feature">Property Sales</span>
+                            <span class="feature">Investment Advisory</span>
+                            <span class="feature">Property Management</span>
+                        </div>
+                        <a href="real-estate.html" class="service-link">
+                            View Properties <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-overlay"></div>
+                        <div class="service-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Project Management</h3>
+                        <p class="service-description">End-to-end project management ensuring quality and timely delivery of construction projects.</p>
+                        <div class="service-features">
+                            <span class="feature">Construction Supervision</span>
+                            <span class="feature">Budget Management</span>
+                            <span class="feature">Quality Assurance</span>
+                        </div>
+                        <a href="project-management.html" class="service-link">
+                            Our Services <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section-padding">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="250">0</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="150">0</h3>
+                        <p class="stat-label">Happy Clients</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="100">0</h3>
+                        <p class="stat-label">% Satisfaction</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="15">0</h3>
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Projects Section -->
+    <section class="latest-projects section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest Projects</h2>
+                <p class="section-subtitle">Recent architectural marvels crafted with precision and passion</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/random/thome1.jpg">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-primary">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Private Residential Dwelling</h3>
+                        <p class="project-location">Thome, Nairobi County</p>
+                        <div class="project-features">
+                            <div class="project-feature">
+                                <i class="fas fa-bed"></i>
+                                <span>5 BR</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-bath"></i>
+                                <span>4 Bath</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-layer-group"></i>
+                                <span>2 Floors</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>4500 sqft</span>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-status completed">Completed</span>
+                            <span class="project-date">Nov 2023</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/Kitale/2.jpg">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-primary">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title"> Residential Dwelling</h3>
+                        <p class="project-location">Milimani-kitale, Trans-Nzoia County</p>
+                        <div class="project-features">
+                            <div class="project-feature">
+                                <i class="fas fa-building"></i>
+                                <span>4 BR</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-bath"></i>
+                                <span>4 Bath</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-layer-group"></i>
+                                <span>2 Floors</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>18000 sqft</span>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-status in-progress">In Progress</span>
+                            <span class="project-date">Dec 2023</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/property/KISMAYO-BUSINESS-CENTER-HOTEL-CONVENTION-CENTER-MALL-MASJID-2-Large-1200x600.webp">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="design-detail.html?id=VP-DES-017" class="btn btn-primary">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Commercial Office Building</h3>
+                        <p class="project-location">Kismayo Business Center Hotel Convention Center Mall Masjid</p>
+                        <div class="project-features">
+                            <div class="project-feature">
+                                <i class="fas fa-door-open"></i>
+                                <span>12 Offices</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-bath"></i>
+                                <span>8 Bath</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-layer-group"></i>
+                                <span>6 Floors</span>
+                            </div>
+                            <div class="project-feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>15000 sqft</span>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-status completed">Completed</span>
+                            <span class="project-date">Oct 2023</span>
+                        </div>
+                    </div>
+                </div>
+               
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="designs.html" class="btn btn-outline">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+            <!-- Stats Counter -->
+            <div class="testimonials-stats">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="100">0</h3>
+                        <p class="stat-label">% Client Satisfaction</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="250">0</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="10">0</h3>+
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Start Your Project?</h2>
+                <p class="cta-description">Contact us today for a free consultation and quote</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                    <a href="https://wa.me/254706720933?text=Hi%20Villapoint%20—%20I'm%20interested%20in%20your%20services.%20My%20name:%20[Name],%20Contact:%20[Phone]" class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Villapoint International Group">
+                    </div>
+                    <p class="footer-description">Leading architectural design, real estate, and project management services in Kenya.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="designs.html">Designs</a></li>
+                        <li><a href="real-estate.html">Real Estate</a></li>
+                        <li><a href="project-management.html">Project Management</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="designs.html">Architectural Designs</a></li>
+                        <li><a href="real-estate.html">Property Sales</a></li>
+                        <li><a href="real-estate.html">Property Management</a></li>
+                        <li><a href="project-management.html">Construction Management</a></li>
+                        <li><a href="project-management.html">Consultancy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+2547 21 401 127</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@villapointinternational.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 09.00 am - 5.00 pm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Villapoint International Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="floating-whatsapp">
+        <a href="https://wa.me/254706720933?text=Hi%20Villapoint%20—%20I'm%20interested%20in%20your%20services.%20My%20name:%20[Name],%20Contact:%20[Phone]" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-to-top" id="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="search-modal">
+        <div class="search-modal-content">
+            <div class="search-header">
+                <h3>Search</h3>
+                <button class="close-search" id="close-search">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="search-form">
+                <input type="text" placeholder="Search for designs, properties, services...">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/carousel.js"></script>
+    <script src="assets/js/counters.js"></script>
+    <script src="assets/js/analytics.js"></script>
+</body>
+</html>

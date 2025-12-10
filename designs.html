@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architectural Designs | Villapoint International Group</title>
+    <meta name="description" content="Explore our premium architectural designs including 5BR, 4BR, 3BR homes, commercial buildings, and apartments in Kenya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-logo">
+            <img src="assets/images/logo.png" alt="Villapoint International Group">
+        </div>
+    </div>
+
+    <!-- Top Info Bar -->
+    <div id="top-info-bar">
+        <div class="container">
+            <div class="info-content">
+                <span class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+2547 21 401 127</span>
+                </span>
+                <span class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@villapointinternational.com</span>
+                </span>
+                <span class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Mon - Fri: 09.00 am - 5.00 pm</span>
+                </span>
+            </div>
+            <div class="mobile-info-toggle">
+                <i class="fas fa-info-circle"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="index.html">
+                        <img src="assets/images/logo.png" alt="Villapoint International Group">
+                    </a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="designs.html" class="nav-link active">Designs</a></li>
+                        <li class="nav-item"><a href="real-estate.html" class="nav-link">Real Estate</a></li>
+                        <li class="nav-item"><a href="project-management.html" class="nav-link">Project Management</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="nav-actions">
+                    <button class="search-btn" id="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="account-btn" id="account-btn">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="designs-hero">
+        <div class="hero-background">
+            <img src="assets/images/migaa/4.jpg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Architectural Designs</h1>
+                <p class="hero-subtitle">Transforming visions into extraordinary living spaces with innovative design solutions</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-number">250+</span>
+                        <span class="stat-label">Designs Created</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                </div>
+                <a href="#category-carousel" class="btn btn-primary hero-cta">
+                    <i class="fas fa-compass"></i> Explore Designs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Carousel Section -->
+    <section class="category-carousel-section section-padding" id="category-carousel">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Browse by Category</h2>
+                <p class="section-subtitle">Select a category to explore our design collections</p>
+            </div>
+            
+            <div class="category-carousel">
+                <div class="carousel-container">
+                    <div class="category-slide active" data-category="5br">
+                        <div class="category-image">
+                            <img src="assets/images/machakos/1.jpg">
+                            <div class="category-overlay">
+                                <h3 class="category-title">5+ BR Homes</h3>
+                                <p class="category-count">4 Premium Designs</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-slide" data-category="4br">
+                        <div class="category-image">
+                            <img src="assets/images/migaa/4.jpg">
+                            <div class="category-overlay">
+                                <h3 class="category-title">4BR Homes</h3>
+                                <p class="category-count">4 Family Designs</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-slide" data-category="3br">
+                        <div class="category-image">
+                            <img src="assets/images/Kitale/1.jpg">
+                            <div class="category-overlay">
+                                <h3 class="category-title">3BR Homes</h3>
+                                <p class="category-count">4 Modern Designs</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-slide" data-category="commercial">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Commercial Buildings">
+                            <div class="category-overlay">
+                                <h3 class="category-title">Commercial</h3>
+                                <p class="category-count">4 Business Designs</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-slide" data-category="apartments">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Apartments">
+                            <div class="category-overlay">
+                                <h3 class="category-title">Apartments</h3>
+                                <p class="category-count">4 Multi-Unit Designs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-prev category-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-next category-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                    <span class="indicator" data-slide="4"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid Section -->
+    <section class="projects-grid-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" id="projects-title">5+ Bedroom Homes</h2>
+                <p class="section-subtitle" id="projects-subtitle">Premium family homes with spacious layouts - 4 Designs Available</p>
+            </div>
+            
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Plan Design Animation Section -->
+    <section class="plan-animation-section section-padding">
+        <div class="container">
+            <div class="animation-container">
+                <div class="animation-content">
+                    <h2 class="animation-title">Design in Motion</h2>
+                    <p class="animation-description">Watch as architectural concepts transform into detailed blueprints</p>
+                    <div class="animation-features">
+                        <div class="feature">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Creative Concepts</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-pencil-ruler"></i>
+                            <span>Precise Drafting</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-cube"></i>
+                            <span>3D Visualization</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="animation-visual">
+                    <div class="plan-animation" id="plan-animation">
+                        <!-- Animated plan will be rendered here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Videos Section -->
+    <section class="videos-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Project Showcase</h2>
+                <p class="section-subtitle">Watch our designs come to life</p>
+            </div>
+            
+            <div class="videos-grid">
+                <div class="video-item">
+                    <div class="video-container">
+                       <iframe 
+    src="https://www.youtube.com/embed/SqsTs-bOqTA"
+    frameborder="0"
+    allowfullscreen>
+</iframe>
+
+                    </div>
+                    <h3 class="video-title">Modern Home Design Process</h3>
+                    <p class="video-description">See how we transform concepts into beautiful living spaces</p>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-container">
+                             <iframe 
+    src="https://www.youtube.com/embed/SqsTs-bOqTA"
+    frameborder="0"
+    allowfullscreen>
+</iframe>
+
+                    </div>
+                    <h3 class="video-title">Construction Excellence</h3>
+                    <p class="video-description">Our commitment to quality construction and attention to detail</p>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-container">
+                            <iframe 
+    src="https://www.youtube.com/embed/SqsTs-bOqTA"
+    frameborder="0"
+    allowfullscreen>
+</iframe>
+
+                    </div>
+                    <h3 class="video-title">Client Success Stories</h3>
+                    <p class="video-description">Hear from our satisfied clients about their dream homes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Bring Your Vision to Life?</h2>
+                <p class="cta-description">Contact us for a free consultation and custom design quote</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get Custom Quote</a>
+                    <a href="https://wa.me/254706720933?text=Hi%20Villapoint%20—%20I'm%20interested%20in%20your%20architectural%20design%20services.%20My%20name:%20[Name],%20Contact:%20[Phone]" class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Villapoint International Group">
+                    </div>
+                    <p class="footer-description">Leading architectural design, real estate, and project management services in Kenya.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="designs.html">Designs</a></li>
+                        <li><a href="real-estate.html">Real Estate</a></li>
+                        <li><a href="project-management.html">Project Management</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Design Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="designs.html" data-category="5br">5BR Homes</a></li>
+                        <li><a href="designs.html" data-category="4br">4BR Homes</a></li>
+                        <li><a href="designs.html" data-category="3br">3BR Homes</a></li>
+                        <li><a href="designs.html" data-category="commercial">Commercial Buildings</a></li>
+                        <li><a href="designs.html" data-category="apartments">Apartments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+2547 21 401 127</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@villapointinternational.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 09.00 am - 5.00 pm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Villapoint International Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-to-top" id="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Project Detail Modal -->
+    <div class="project-modal" id="project-modal">
+        <div class="project-modal-content">
+            <button class="project-modal-close" id="project-modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="project-modal-body" id="project-modal-body">
+                <!-- Project details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/designs.js"></script>
+    <script src="assets/js/plan-animation.js"></script>
+    <script src="assets/js/analytics.js"></script>
+</body>
+</html>

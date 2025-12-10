@@ -1,0 +1,277 @@
+{
+  "projects": [
+    {
+      "id": "VP-DES-001",
+      "title": "Modern 5BR Family Home",
+      "category": "5br",
+      "price": 8500000,
+      "priceDisplay": "KES 8.5M",
+      "images": [
+        "assets/images/projects/design-001-1.jpg",
+        "assets/images/projects/design-001-2.jpg",
+        "assets/images/projects/design-001-3.jpg",
+        "assets/images/projects/design-001-4.jpg",
+        "assets/images/projects/design-001-5.jpg"
+      ],
+      "thumbnail": "assets/images/projects/design-001-thumb.jpg",
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "floors": 2,
+      "area": "4500 sqft",
+      "plotSize": "0.25 Acres",
+      "garage": "2 Cars",
+      "description": "This exquisite modern family home combines contemporary architecture with functional family living. Featuring an open-plan design, premium finishes, and energy-efficient features.",
+      "features": [
+        "Spacious open-plan living and dining area",
+        "Modern kitchen with premium appliances",
+        "Master suite with walk-in closet and en-suite bathroom",
+        "Energy-efficient design with solar readiness",
+        "Outdoor entertainment area with covered patio",
+        "Double garage with automated doors",
+        "Smart home technology integration"
+      ],
+      "specifications": {
+        "foundation": "Reinforced concrete",
+        "walls": "Stone and plaster finish",
+        "roof": "Concrete tiles",
+        "windows": "Aluminum double glazed",
+        "flooring": "Porcelain tiles and hardwood",
+        "kitchen": "Fitted with granite countertops",
+        "bathrooms": "Premium sanitary ware"
+      },
+      "videos": [
+        {
+          "title": "3D Walkthrough",
+          "url": "https://youtube.com/embed/example1",
+          "thumbnail": "assets/images/projects/video-1-thumb.jpg"
+        },
+        {
+          "title": "Construction Process",
+          "url": "https://youtube.com/embed/example2",
+          "thumbnail": "assets/images/projects/video-2-thumb.jpg"
+        }
+      ],
+      "deliveryTime": "4-6 Weeks",
+      "warranty": "1 Year",
+      "revisions": "2 Free Revisions",
+      "status": "available",
+      "featured": true,
+      "createdAt": "2023-10-15",
+      "updatedAt": "2023-10-15"
+    },
+    {
+      "id": "VP-DES-002",
+      "title": "Luxury 4BR Villa",
+      "category": "4br",
+      "price": 6200000,
+      "priceDisplay": "KES 6.2M",
+      "images": [
+        "assets/images/projects/design-002-1.jpg",
+        "assets/images/projects/design-002-2.jpg",
+        "assets/images/projects/design-002-3.jpg"
+      ],
+      "thumbnail": "assets/images/projects/design-002-thumb.jpg",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "floors": 2,
+      "area": "3800 sqft",
+      "plotSize": "0.2 Acres",
+      "garage": "2 Cars",
+      "description": "Elegant villa design with modern amenities and luxurious finishes, perfect for comfortable family living with style.",
+      "features": [
+        "Open concept living spaces",
+        "Gourmet kitchen with island",
+        "Master bedroom with private balcony",
+        "Landscaped garden",
+        "Swimming pool area",
+        "Home office space"
+      ],
+      "specifications": {
+        "foundation": "Reinforced concrete",
+        "walls": "Brick and plaster",
+        "roof": "Clay tiles",
+        "windows": "UPVC double glazed",
+        "flooring": "Ceramic tiles and carpet",
+        "kitchen": "Modern fitted kitchen",
+        "bathrooms": "Contemporary fixtures"
+      },
+      "videos": [],
+      "deliveryTime": "3-5 Weeks",
+      "warranty": "1 Year",
+      "revisions": "2 Free Revisions",
+      "status": "available",
+      "featured": true,
+      "createdAt": "2023-09-20",
+      "updatedAt": "2023-09-20"
+    },
+    {
+      "id": "VP-DES-003",
+      "title": "Contemporary 3BR House",
+      "category": "3br",
+      "price": 4800000,
+      "priceDisplay": "KES 4.8M",
+      "images": [
+        "assets/images/projects/design-003-1.jpg",
+        "assets/images/projects/design-003-2.jpg"
+      ],
+      "thumbnail": "assets/images/projects/design-003-thumb.jpg",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 1,
+      "area": "2800 sqft",
+      "plotSize": "0.15 Acres",
+      "garage": "1 Car",
+      "description": "Modern single-story home designed for efficient living with contemporary aesthetics and practical layout.",
+      "features": [
+        "Open plan living area",
+        "Modern kitchen design",
+        "Three spacious bedrooms",
+        "Covered veranda",
+        "Energy efficient design",
+        "Low maintenance exterior"
+      ],
+      "specifications": {
+        "foundation": "Strip foundation",
+        "walls": "Brick and render",
+        "roof": "Metal roofing",
+        "windows": "Aluminum frames",
+        "flooring": "Vinyl and tiles",
+        "kitchen": "Standard fittings",
+        "bathrooms": "Basic sanitary ware"
+      },
+      "videos": [],
+      "deliveryTime": "2-4 Weeks",
+      "warranty": "1 Year",
+      "revisions": "1 Free Revision",
+      "status": "available",
+      "featured": false,
+      "createdAt": "2023-11-05",
+      "updatedAt": "2023-11-05"
+    },
+    {
+      "id": "VP-DES-004",
+      "title": "Commercial Office Building",
+      "category": "commercial",
+      "price": 15000000,
+      "priceDisplay": "KES 15M",
+      "images": [
+        "assets/images/projects/design-004-1.jpg",
+        "assets/images/projects/design-004-2.jpg"
+      ],
+      "thumbnail": "assets/images/projects/design-004-thumb.jpg",
+      "bedrooms": 0,
+      "bathrooms": 6,
+      "floors": 3,
+      "area": "12000 sqft",
+      "plotSize": "0.5 Acres",
+      "garage": "10 Cars",
+      "description": "Modern commercial building designed for office spaces with efficient layout and professional aesthetics.",
+      "features": [
+        "Open office spaces",
+        "Meeting rooms",
+        "Reception area",
+        "Staff facilities",
+        "Parking lot",
+        "Landscaped surroundings"
+      ],
+      "specifications": {
+        "foundation": "Raft foundation",
+        "walls": "Curtain wall system",
+        "roof": "Flat roof",
+        "windows": "Aluminum glazing",
+        "flooring": "Carpet and tiles",
+        "elevator": "Passenger lift",
+        "ac": "Central air conditioning"
+      },
+      "videos": [],
+      "deliveryTime": "6-8 Weeks",
+      "warranty": "2 Years",
+      "revisions": "3 Free Revisions",
+      "status": "available",
+      "featured": false,
+      "createdAt": "2023-08-12",
+      "updatedAt": "2023-08-12"
+    },
+    {
+      "id": "VP-DES-005",
+      "title": "Modern Apartment Block",
+      "category": "apartments",
+      "price": 22000000,
+      "priceDisplay": "KES 22M",
+      "images": [
+        "assets/images/projects/design-005-1.jpg",
+        "assets/images/projects/design-005-2.jpg"
+      ],
+      "thumbnail": "assets/images/projects/design-005-thumb.jpg",
+      "bedrooms": 12,
+      "bathrooms": 12,
+      "floors": 4,
+      "area": "18000 sqft",
+      "plotSize": "0.3 Acres",
+      "garage": "8 Cars",
+      "description": "Four-story apartment building with modern units designed for urban living and rental investment.",
+      "features": [
+        "12 self-contained units",
+        "Common amenities",
+        "Security system",
+        "Elevator access",
+        "Balconies",
+        "Underground parking"
+      ],
+      "specifications": {
+        "foundation": "Pile foundation",
+        "walls": "Reinforced concrete",
+        "roof": "Concrete slab",
+        "windows": "Aluminum sliding",
+        "flooring": "Tiles throughout",
+        "elevator": "2 Passenger lifts",
+        "security": "CCTV and access control"
+      },
+      "videos": [],
+      "deliveryTime": "8-12 Weeks",
+      "warranty": "2 Years",
+      "revisions": "3 Free Revisions",
+      "status": "available",
+      "featured": true,
+      "createdAt": "2023-07-30",
+      "updatedAt": "2023-07-30"
+    }
+  ],
+  "categories": [
+    {
+      "id": "5br",
+      "name": "5 Bedroom Homes",
+      "description": "Spacious family homes with five bedrooms",
+      "count": 3
+    },
+    {
+      "id": "4br",
+      "name": "4 Bedroom Homes",
+      "description": "Comfortable family homes with four bedrooms",
+      "count": 2
+    },
+    {
+      "id": "3br",
+      "name": "3 Bedroom Homes",
+      "description": "Compact homes with three bedrooms",
+      "count": 2
+    },
+    {
+      "id": "commercial",
+      "name": "Commercial Buildings",
+      "description": "Office and commercial space designs",
+      "count": 1
+    },
+    {
+      "id": "apartments",
+      "name": "Apartments",
+      "description": "Multi-unit residential buildings",
+      "count": 1
+    }
+  ],
+  "meta": {
+    "totalProjects": 9,
+    "lastUpdated": "2023-11-25",
+    "version": "1.0"
+  }
+}

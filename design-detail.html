@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Details | Villapoint International Group</title>
+    <meta name="description" content="Explore detailed architectural designs from Villapoint International Group. View project specifications, features, and contact us for custom designs.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-logo">
+            <img src="assets/images/logo.png" alt="Villapoint International Group">
+        </div>
+    </div>
+
+    <!-- Top Info Bar -->
+    <div id="top-info-bar">
+        <div class="container">
+            <div class="info-content">
+                <span class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+2547 21 401 127</span>
+                </span>
+                <span class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@villapointinternational.com</span>
+                </span>
+                <span class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Mon - Fri: 09.00 am - 5.00 pm</span>
+                </span>
+            </div>
+            <div class="mobile-info-toggle">
+                <i class="fas fa-info-circle"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="index.html">
+                        <img src="assets/images/logo.png" alt="Villapoint International Group">
+                    </a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="designs.html" class="nav-link active">Designs</a></li>
+                        <li class="nav-item"><a href="real-estate.html" class="nav-link">Real Estate</a></li>
+                        <li class="nav-item"><a href="project-management.html" class="nav-link">Project Management</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="nav-actions">
+                    <button class="search-btn" id="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="account-btn" id="account-btn">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Category Navigation -->
+    <section class="category-nav section-padding bg-light">
+        <div class="container">
+            <div class="category-breadcrumb">
+                <a href="designs.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Designs
+                </a>
+                <div class="category-tabs" id="category-tabs">
+                    <button class="category-tab active" data-category="5br">5BR Homes</button>
+                    <button class="category-tab" data-category="4br">4BR Homes</button>
+                    <button class="category-tab" data-category="3br">3BR Homes</button>
+                    <button class="category-tab" data-category="commercial">Commercial</button>
+                    <button class="category-tab" data-category="apartments">Apartments</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery -->
+    <section class="project-gallery">
+        <div class="gallery-main">
+            <div class="main-image">
+                <img src="assets/images/placeholder.jpg" alt="Project Main Image" id="main-image">
+                <button class="gallery-zoom" id="gallery-zoom">
+                    <i class="fas fa-expand"></i>
+                </button>
+            </div>
+        </div>
+        <div class="gallery-thumbnails" id="gallery-thumbnails">
+            <!-- Thumbnails will be populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Project Details -->
+    <section class="project-details section-padding">
+        <div class="container">
+            <div class="project-layout">
+                <div class="project-main">
+                    <div class="project-header">
+                        <h1 class="project-title" id="project-title">Modern 5BR Family Home</h1>
+                        <p class="project-reference">Reference: <span id="project-reference">VP-DES-001</span></p>
+                        <div class="project-meta">
+                            <span class="project-price" id="project-price">KES 8,500,000</span>
+                            <span class="project-category" id="project-category">5BR Homes</span>
+                        </div>
+                    </div>
+
+                    <div class="project-description">
+                        <h2>Design Overview</h2>
+                        <p id="project-description">This exquisite modern family home combines contemporary architecture with functional family living. Featuring an open-plan design, premium finishes, and energy-efficient features.</p>
+                        
+                        <h3>Key Features</h3>
+                        <ul class="feature-list" id="project-features">
+                            <!-- Features will be populated by JavaScript -->
+                        </ul>
+                    </div>
+
+                    <div class="project-specifications">
+                        <h2>Technical Specifications</h2>
+                        <div class="specs-grid" id="project-specs">
+                            <!-- Specifications will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Project Videos -->
+                    <div class="project-videos">
+                        <h2>Project Videos</h2>
+                        <div class="videos-grid">
+                            <div class="video-container">
+                                <div class="video-placeholder" data-video-id="YOUR_VIDEO_ID_1">
+                                    <i class="fas fa-play"></i>
+                                    <p>3D Walkthrough Video</p>
+                                </div>
+                            </div>
+                            <div class="video-container">
+                                <div class="video-placeholder" data-video-id="YOUR_VIDEO_ID_2">
+                                    <i class="fas fa-play"></i>
+                                    <p>Construction Process</p>
+                                </div>
+                            </div>
+                            <div class="video-container">
+                                <div class="video-placeholder" data-video-id="YOUR_VIDEO_ID_3">
+                                    <i class="fas fa-play"></i>
+                                    <p>Client Testimonial</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-sidebar">
+                    <div class="action-card">
+                        <h3 class="action-title">Get This Design</h3>
+                        <div class="action-buttons">
+                            <button class="btn btn-primary btn-block" id="get-quote-btn">
+                                <i class="fas fa-file-alt"></i> Get Quote
+                            </button>
+                            <a href="#" class="btn btn-secondary btn-block" id="whatsapp-inquiry" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                            </a>
+                            <button class="btn btn-outline btn-block" id="download-plan-btn">
+                                <i class="fas fa-download"></i> Download Plan
+                            </button>
+                        </div>
+                        <div class="action-info">
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Delivery: 4-6 Weeks</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>1 Year Warranty</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-sync-alt"></i>
+                                <span>Free Revisions</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3 class="contact-title">Need Customization?</h3>
+                        <p class="contact-description">We can modify this design to suit your specific requirements and plot size.</p>
+                        <div class="contact-actions">
+                            <a href="tel:+254721401127" class="contact-link">
+                                <i class="fas fa-phone"></i> Call Now
+                            </a>
+                            <a href="mailto:info@villapointinternational.com" class="contact-link">
+                                <i class="fas fa-envelope"></i> Email Us
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Related Projects -->
+                    <div class="related-projects">
+                        <h3 class="related-title">Related Designs</h3>
+                        <div class="related-list" id="related-projects">
+                            <!-- Related projects will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similar Designs -->
+    <section class="similar-designs section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">More Designs in This Category</h2>
+                <p class="section-subtitle">Explore other designs you might like</p>
+            </div>
+            <div class="designs-carousel">
+                <div class="carousel-container" id="category-projects-carousel">
+                    <!-- Category projects will be populated by JavaScript -->
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-prev category-projects-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-next category-projects-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section-padding">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="250">0</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="150">0</h3>
+                        <p class="stat-label">Happy Clients</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="100">0</h3>
+                        <p class="stat-label">% Satisfaction</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="15">0</h3>
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Start Your Project?</h2>
+                <p class="cta-description">Contact us today for a free consultation and quote</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                    <a href="https://wa.me/254706720933?text=Hi%20Villapoint%20—%20I'm%20interested%20in%20your%20architectural%20design%20services.%20My%20name:%20[Name],%20Contact:%20[Phone]" class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Villapoint International Group">
+                    </div>
+                    <p class="footer-description">Leading architectural design, real estate, and project management services in Kenya.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="designs.html">Designs</a></li>
+                        <li><a href="real-estate.html">Real Estate</a></li>
+                        <li><a href="project-management.html">Project Management</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Design Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="design-detail.html?category=5br">5BR Homes</a></li>
+                        <li><a href="design-detail.html?category=4br">4BR Homes</a></li>
+                        <li><a href="design-detail.html?category=3br">3BR Homes</a></li>
+                        <li><a href="design-detail.html?category=commercial">Commercial Buildings</a></li>
+                        <li><a href="design-detail.html?category=apartments">Apartments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+2547 21 401 127</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@villapointinternational.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 09.00 am - 5.00 pm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Villapoint International Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="floating-whatsapp">
+        <a href="#" id="floating-whatsapp-link" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-to-top" id="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-prev" id="lightbox-prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="lightbox-next" id="lightbox-next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <img src="" alt="" id="lightbox-image">
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="video-modal">
+        <div class="video-modal-content">
+            <button class="video-close" id="video-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-wrapper">
+                <iframe id="video-iframe" width="100%" height="100%" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quote Modal -->
+    <div class="quote-modal" id="quote-modal">
+        <div class="quote-modal-content">
+            <div class="quote-header">
+                <h3 id="quote-modal-title">Get Quote</h3>
+                <button class="quote-close" id="quote-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="quote-form" id="quote-form">
+                <div class="form-group">
+                    <label for="quote-name">Full Name *</label>
+                    <input type="text" id="quote-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="quote-email">Email Address *</label>
+                    <input type="email" id="quote-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="quote-phone">Phone Number *</label>
+                    <input type="tel" id="quote-phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="quote-location">Project Location</label>
+                    <input type="text" id="quote-location" name="location">
+                </div>
+                <div class="form-group">
+                    <label for="quote-plot-size">Plot Size</label>
+                    <input type="text" id="quote-plot-size" name="plot_size" placeholder="e.g., 0.25 Acres">
+                </div>
+                <div class="form-group">
+                    <label for="quote-message">Additional Requirements</label>
+                    <textarea id="quote-message" name="message" rows="4" placeholder="Tell us about any customizations or specific requirements..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Submit Quote Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/design-detail.js"></script>
+    <script src="assets/js/counters.js"></script>
+    <script src="assets/js/analytics.js"></script>
+</body>
+</html>
