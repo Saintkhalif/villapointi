@@ -437,31 +437,30 @@ class DesignsPage {
             // 5BR Projects
             {
                 id: 'VP-DES-001',
-                title: 'Modern 7BR Pitched Roof',
+                title: 'Modern 5BR Pitched Roof',
                 category: '5br',
                 price: 6000000,
-                priceDisplay: 'KES 60M',
+                priceDisplay: 'MERU FARM KITALE',
                 images: [
                     'assets/images/Kitale/1.jpg',
                     'assets/images/Kitale/2.jpg',
                     'assets/images/Kitale/3.jpg',
                     'assets/images/Kitale/4.jpg'
                 ],
-                bedrooms: 7,
-                bathrooms: 4,
+                bedrooms: 5,
+                bathrooms: 5,
                 floors: 2,
                 area: '4500 sqft',
                 plotSize: '0.25 Acres',
-                garage: '3 Cars',
+                garage: '2 Cars',
                 description: 'This exquisite modern family home combines contemporary architecture with functional family living. Featuring an open-plan design, premium finishes, and energy-efficient features that create the perfect environment for family life and entertainment.',
                 features: [
-                    'Spacious open-plan living and dining area',
-                    'Modern kitchen with premium appliances',
-                    'Master suite with walk-in closet and en-suite bathroom',
-                    'Energy-efficient design with solar readiness',
-                    'Outdoor entertainment area with covered patio',
-                    'Double garage with automated doors',
-                    'Smart home technology integration'
+                    'Sunken living room and mini-lounge',
+                    'Closed kitchen with pantry',
+                    '2 Master bedrooms with walk-in closet and en-suite bathroom',
+                    'Family / prayer room with terrace',
+                    '3 all ensuite guest rooms',
+                    'Laundry'
                 ]
             },
             {
@@ -469,7 +468,7 @@ class DesignsPage {
                 title: 'Luxury 5BR Flatroof',
                 category: '5br',
                 price: 12500000,
-                priceDisplay: 'KES 12.5M',
+                priceDisplay: 'KERARAPON',
                 images: [
                     'assets/images/machakos/1.jpg',
                     'assets/images/machakos/2.jpg',
@@ -481,92 +480,64 @@ class DesignsPage {
                 bedrooms: 5,
                 bathrooms: 5,
                 floors: 2,
-                area: '5200 sqft',
+                area: '520 m²',
                 plotSize: '0.35 Acres',
                 garage: '3 Cars',
                 description: 'An exceptional luxury villa designed for those who appreciate the finer things in life. This property features premium materials, sophisticated design elements, and unparalleled attention to detail throughout.',
                 features: [
-                    'Grand entrance with double-height ceiling',
-                    'Home theater and entertainment room',
-                    'Swimming pool and outdoor kitchen',
-                    'Staff quarters and separate entrance',
-                    'Wine cellar and bar area',
-                    'Smart home automation system',
-                    'Landscaped gardens with irrigation'
+                    'Double volume living room ',
+                    'Ensuite SQ with laundry area and airing space',
+                    'Kitchen,breakfast nook and pantry',
+                    'Pool terrace with changing room',
+                    'Ensuite master bedroom with walk-in closet and balcony',
+                    '3 ensuite childrens bedrooms',
+                    'Family area with terrace'
                 ]
             },
-            {
-                id: 'VP-DES-003',
-                title: '5BR Bungalow',
-                category: '5br',
-                price: 9800000,
-                priceDisplay: 'KES 9.8M',
-                images: [
-                    'assets/images/mogusu/1.jpg',
-                  'assets/images/mogusu/2.jpg',
-                  'assets/images/mogusu/3.jpg',
-                  'assets/images/mogusu/4.jpg'
-                ],
-                bedrooms: 5,
-                bathrooms: 4,
-                floors: 2,
-                area: '4800 sqft',
-                plotSize: '0.28 Acres',
-                garage: '2 Cars',
-                description: 'Sleek contemporary design meets functional family living in this stunning 5-bedroom residence. Clean lines, abundant natural light, and innovative space planning create a harmonious living environment.',
-                features: [
-                    'Floor-to-ceiling windows throughout',
-                    'Open concept living spaces',
-                    'Rooftop terrace with panoramic views',
-                    'Home office with separate entrance',
-                    'Energy-efficient building materials',
-                    'Minimalist interior design aesthetic',
-                    'Integrated smart lighting system'
-                ]
-            },
+          
                       {
                 id: 'VP-DES-004',
                 title: 'Executive Family Home',
                 category: '5br',
                 price: 15800000,
-                priceDisplay: 'KES 15.8M',
+                priceDisplay: 'FAMILY HOME',
                 images: [
                     'assets/images/caesar/1.jpg',
                     'assets/images/caesar/2.jpg',
                     'assets/images/caesar/3.jpg'
                 ],
                 bedrooms: 5,
-                bathrooms: 4,
-                floors: 2,
+                bathrooms: 6,
+                floors: 3,
                 area: '5800 sqft',
                 plotSize: '0.4 Acres',
                 garage: '3 Cars',
                 description: 'Magnificent estate home that combines traditional elegance with modern comforts. Perfect for large families who value privacy, space, and sophisticated living in a secure environment.',
                 features: [
-                    'Formal living and dining rooms with fireplace',
-                    'Library and study area with custom shelving',
-                    'Guest suite with private entrance and kitchenette',
-                    'Covered veranda and multiple patio areas',
-                    'Three-car garage with workshop space',
-                    'Comprehensive security system with CCTV',
-                    'Mature landscaping with water features'
+                    'Double volume living room with breakfast nook',
+                    'kitchen and pantry',
+                    'Laundry + airing area',
+                    'Ensuite DSQ',
+                    'Attic bedroom and gym ',
+                    'Master bedroom with walk-in closet and balcony',
+                    'Family room with terrace'
                 ]
             },
 
             // 4BR Projects (4 projects)
             {
                 id: 'VP-DES-005',
-                title: '4 BR MAISONETTE',
+                title: '4 BR MODERN VILLA',
                 category: '4br',
                 price: 6200000,
-                priceDisplay: 'KES 40M',
+                priceDisplay: 'PITCHED ROOF',
                 images: [
-                    'assets/images/migaa/1.jpg',
-                    'assets/images/migaa/2.jpg',
-                    'assets/images/migaa/3.jpg',
-                     'assets/images/migaa/5.jpg',
-                      'assets/images/migaa/6.jpg',
-                       'assets/images/migaa/7.jpg'
+                    'assets/images/4Br/PROF MWAMZANDI/1.JPG',
+                    'assets/images/4Br/PROF MWAMZANDI/2.JPG',
+                    'assets/images/4Br/PROF MWAMZANDI/3.JPG',
+                     'assets/images/4Br/PROF MWAMZANDI/4.JPG',
+                      'assets/images/4Br/PROF MWAMZANDI/5.JPG',
+                       'assets/images/4Br/PROF MWAMZANDI/6.JPG'
                 ],
                 bedrooms: 4,
                 bathrooms: 3,
@@ -576,52 +547,26 @@ class DesignsPage {
                 garage: '2 Cars',
                 description: 'Elegant family villa that perfectly balances modern aesthetics with practical living. Designed for comfort and style, this home offers spacious rooms and intelligent layout planning.',
                 features: [
-                    'Double volume living room',
-                    'Gourmet kitchen & Dining room ',
-                    'Master bedroom with private balcony',
-                    'Ensuite bedrooms with private balconies',
-                    'Walk-in closets',
-                    'Dedicated home office space',
-                    '3 servants quarters'
+                    'Living room with dining area',
+                    'Master ensuite with walk-in closet and terrace',
+                    '3 ensuite bedrooms',
+                    'Closed kitchen with terrace',
+                    'Laundry area',
+                    'Pantry',
+                    '2 Car garage'
                 ]
             },
-            {
-                id: 'VP-DES-006',
-                title: 'Contemporary 4BR Duplex',
-                category: '4br',
-                price: 5500000,
-                priceDisplay: 'KES 5.5M',
-                images: [
-                    'assets/images/caesar/1.jpg'
-                    
-                ],
-                bedrooms: 4,
-                bathrooms: 3,
-                floors: 2,
-                area: '3200 sqft',
-                plotSize: '0.18 Acres',
-                garage: '2 Cars',
-                description: 'Smart two-story design that maximizes space and functionality. Perfect for growing families who need separate living and sleeping zones with modern amenities.',
-                features: [
-                    'Separate living and sleeping zones',
-                    'Private balcony for master bedroom',
-                    'Open-plan kitchen and family room',
-                    'Powder room on ground floor',
-                    'Built-in entertainment center',
-                    'Energy-star rated appliances',
-                    'Low-maintenance exterior finishes'
-                ]
-            },
+           
             {
                 id: 'VP-DES-007',
                 title: 'Classic 4BR Family Home',
                 category: '4br',
                 price: 5900000,
-                priceDisplay: 'KES 5.9M',
+                priceDisplay: '4 BEDROOM WITH DSQ',
                 images: [
-                    'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/4Br/kefa/1.jpg',
+                    'assets/images/4Br/kefa/2.jpg',
+                    'assets/images/4Br/kefa/3.jpg'
                 ],
                 bedrooms: 4,
                 bathrooms: 3,
@@ -631,13 +576,13 @@ class DesignsPage {
                 garage: '2 Cars',
                 description: 'Timeless family home design that combines traditional aesthetics with modern functionality. Warm and inviting spaces perfect for creating lasting family memories.',
                 features: [
-                    'Formal dining room for special occasions',
-                    'Cozy family room with fireplace',
-                    'Breakfast nook in kitchen area',
-                    'Spacious walk-in pantry',
-                    'Linen storage closets throughout',
-                    'Charming front porch seating',
-                    'Mature tree landscaping'
+                    'Master bedroom with balcony',
+                    '2 guest bedrooms with balconies',
+                    'Dining,kitchen area and lounge',
+                    'Spacious laundy area',
+                    'DSQ',
+                    'Photo/trophy cabinet',
+                    'Family room with balcony'
                 ]
             },
             {
@@ -645,11 +590,11 @@ class DesignsPage {
                 title: 'Executive 4BR Residence',
                 category: '4br',
                 price: 7200000,
-                priceDisplay: 'KES 7.2M',
+                priceDisplay: '',
                 images: [
-                    'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600566753151-384129cf4e3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/4Br/ben/1.jpg',
+                    'assets/images/4Br/ben/2.jpg',
+                    'assets/images/4Br/ben/3.jpg'
                 ],
                 bedrooms: 4,
                 bathrooms: 4,
@@ -675,11 +620,11 @@ class DesignsPage {
                 title: 'Modern 3BR Bungalow',
                 category: '3br',
                 price: 4800000,
-                priceDisplay: 'KES 4.8M',
+                priceDisplay: '',
                 images: [
-                    'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/3Br Maisonattes/eric/1.jpg',
+                    'assets/images/3Br Maisonattes/eric/2.jpg',
+                    'assets/images/3Br Maisonattes/eric/3.jpg'
                 ],
                 bedrooms: 3,
                 bathrooms: 2,
@@ -687,15 +632,15 @@ class DesignsPage {
                 area: '2800 sqft',
                 plotSize: '0.15 Acres',
                 garage: '1 Car',
-                description: 'Charming single-story home that combines modern design with practical living. Perfect for young families, couples, or those looking for low-maintenance living without compromising on style.',
+                description: 'Charming home that combines modern design with practical living. Perfect for young families, couples, or those looking for low-maintenance living without compromising on style.',
                 features: [
-                    'Open plan living and dining area',
-                    'Modern kitchen with breakfast bar',
-                    'Three well-proportioned bedrooms',
-                    'Covered veranda for outdoor living',
-                    'Energy efficient design and materials',
-                    'Low maintenance exterior finishes',
-                    'Ample natural light throughout'
+                    'Lounge and dining',
+                    'Closed kitchen with pantry and wine rack',
+                    '2 ensuite guest bedrooms with terrace ',
+                    'Ensuite master bedroom with balcony',
+                    'Family room ',
+                    'study room with balcony',
+                    '2 ensuite childrens bedrooms'
                 ]
             },
             {
@@ -705,9 +650,9 @@ class DesignsPage {
                 price: 4200000,
                 priceDisplay: 'KES 4.2M',
                 images: [
-                    'https://images.unsplash.com/photo-1605146769289-440113cc3d00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600566753151-384129cf4e3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/3Br Maisonattes/jos/1.jpg',
+                    'assets/images/3Br Maisonattes/jos/2.jpg',
+                    'assets/images/3Br Maisonattes/jos/3.jpg'
                 ],
                 bedrooms: 3,
                 bathrooms: 2,
@@ -731,125 +676,100 @@ class DesignsPage {
                 title: 'Minimalist 3BR Home',
                 category: '3br',
                 price: 4500000,
-                priceDisplay: 'KES 4.5M',
+                priceDisplay: 'KAREN RESIDENCY',
                 images: [
-                    'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/3Br Maisonattes/mudeizi/1.jpeg',
+                    'assets/images/3Br Maisonattes/mudeizi/2.jpeg',
+                    'assets/images/3Br Maisonattes/mudeizi/3.jpeg'
                 ],
                 bedrooms: 3,
                 bathrooms: 2,
                 floors: 1,
-                area: '2600 sqft',
+                area: '346 m²',
                 plotSize: '0.14 Acres',
-                garage: '1 Car',
+                garage: '3 Cars',
                 description: 'Clean, minimalist design that focuses on functionality and simplicity. This home proves that less can be more with its thoughtful layout and quality finishes.',
                 features: [
-                    'Clean lines and simple forms',
-                    'Quality over quantity approach',
-                    'Easy to maintain and clean',
-                    'Focus on natural materials',
-                    'Uncluttered living spaces',
-                    'Efficient use of every square foot',
+                    'Ensuite mastter bedroom',
+                    '3 ensuite bedrooms',
+                    'Closed kitchen with store',
+                    'Lounge, loby and dining area',
+                    'Ensuite gym with changing room',
+                    
                     'Sustainable building practices'
-                ]
-            },
-            {
-                id: 'VP-DES-012',
-                title: 'Cozy 3BR Cottage',
-                category: '3br',
-                price: 3900000,
-                priceDisplay: 'KES 3.9M',
-                images: [
-                    'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1600566753151-384129cf4e3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
-                ],
-                bedrooms: 3,
-                bathrooms: 2,
-                floors: 1,
-                area: '2200 sqft',
-                plotSize: '0.1 Acres',
-                garage: '1 Car',
-                description: 'Charming cottage-style home that offers warmth and character. Perfect for those who appreciate traditional design with modern comforts in a manageable size.',
-                features: [
-                    'Charming cottage aesthetic',
-                    'Warm and inviting interior',
-                    'Perfect for small families',
-                    'Low maintenance requirements',
-                    'Energy efficient design',
-                    'Cozy outdoor living spaces',
-                    'Traditional with modern amenities'
                 ]
             },
 
             // Commercial Projects (4 projects)
             {
                 id: 'VP-DES-013',
-                title: 'Modern Office Complex',
+                title: 'Naivasha Estate',
                 category: 'commercial',
                 price: 25000000,
-                priceDisplay: 'KES 25M',
+                priceDisplay: '',
                 images: [
-                    'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/commercials/naivasha/1.jpg',
+                    'assets/images/commercials/naivasha/2.jpg',
+                    'assets/images/commercials/naivasha/3.jpg'
                 ],
-                bedrooms: 0,
-                bathrooms: 8,
-                floors: 4,
-                area: '15000 sqft',
-                plotSize: '0.5 Acres',
-                garage: '20 Cars',
-                description: 'State-of-the-art office complex designed for modern businesses. Features flexible workspace configurations, premium amenities, and sustainable design principles.',
+                bedrooms: '',
+                bathrooms:'' ,
+                floors:'' ,
+                area: '',
+                plotSize: '',
+                garage: '',
+                description: '',
                 features: [
-                    'Flexible office space configurations',
-                    'Modern meeting and conference rooms',
-                    'Professional reception and lobby area',
-                    'Staff facilities and break rooms',
-                    'Ample parking with security',
-                    'Landscaped outdoor areas',
-                    'LEED certified sustainable design'
+                  'Spacious modern apartment units',
+  'Well-designed living and dining areas',
+  'Fully fitted kitchens with quality finishes',
+  'Comfortable bedrooms with ample storage',
+  'Secure gated estate with 24/7 security',
+  'Ample parking for residents and visitors',
+  'Landscaped green spaces and common areas'
                 ]
             },
             {
                 id: 'VP-DES-014',
-                title: 'Law firm Office space',
+                title: 'Office spaces',
                 category: 'commercial',
                 price: 18000000,
-                priceDisplay: 'KES 8M',
+                priceDisplay: '',
                 images: [
-                    '',
-                    'https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/commercial/3.webp',
+                    'assets/images/commercial/1.webp',
+                    'assets/images/commercial/2.webp'
                 ],
-                bedrooms: 0,
-                bathrooms: 6,
-                floors: 2,
-                area: '12000 sqft',
-                plotSize: '0.4 Acres',
-                garage: '15 Cars',
-                description: 'Vibrant retail shopping plaza designed to attract customers and support business growth. Strategic layout maximizes retail visibility and customer flow.',
-                features: [
-                    'Strategic storefront visibility',
-                    'High customer traffic design',
-                    'Modern retail space layouts',
-                    'Shared common areas',
-                    'Adequate parking facilities',
-                    'Security and surveillance systems',
-                    'Flexible unit configurations'
+               bedrooms: 5,
+bathrooms: 6,
+floors: 2,
+area: '12000 sqft',
+plotSize: '0.4 Acres',
+garage: '4 Cars',
+description: 'Luxury estate villa designed for upscale family living. Expansive layout offers generous living spaces, premium finishes, and a seamless connection between indoor and outdoor areas within a secure gated estate.',
+features: [
+  'Spacious ensuite bedrooms',
+  'Open-plan living and dining areas',
+  'Modern fitted kitchen with pantry',
+  'Private garden and outdoor spaces',
+  'Secure gated community',
+  'Ample parking and driveway space',
+  'High-quality finishes throughout'
+
+
                 ]
             },
             {
                 id: 'VP-DES-015',
-                title: 'Mixed-Use Development',
+                title: 'Estate Villas',
                 category: 'commercial',
                 price: 35000000,
-                priceDisplay: 'KES 35M',
+                priceDisplay: '',
                 images: [
-                    'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/Commercials/1.jpg',
+                    'assets/images/Commercials/2.jpg',
+                    'assets/images/Commercials/3.jpg'
+                    
                 ],
                 bedrooms: 12,
                 bathrooms: 16,
@@ -868,34 +788,7 @@ class DesignsPage {
                     'Sustainable urban design'
                 ]
             },
-            {
-                id: 'VP-DES-016',
-                title: 'Industrial Warehouse',
-                category: 'commercial',
-                price: 22000000,
-                priceDisplay: 'KES 22M',
-                images: [
-                    'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
-                ],
-                bedrooms: 0,
-                bathrooms: 4,
-                floors: 1,
-                area: '25000 sqft',
-                plotSize: '1.2 Acres',
-                garage: 'Loading Docks',
-                description: 'Functional industrial warehouse designed for manufacturing, storage, and distribution. Built to accommodate heavy equipment and efficient logistics operations.',
-                features: [
-                    'High ceiling clearance for storage',
-                    'Loading docks and bay doors',
-                    'Office and administrative spaces',
-                    'Heavy-duty flooring and structure',
-                    'Utility and mechanical rooms',
-                    'Security and access control',
-                    'Expandable design for growth'
-                ]
-            },
+           
 
             // Apartment Projects (4 projects)
             {
@@ -903,11 +796,12 @@ class DesignsPage {
                 title: 'Luxury Apartment Complex',
                 category: 'apartments',
                 price: 45000000,
-                priceDisplay: 'KES 45M',
+                priceDisplay: '',
                 images: [
-                    'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1484154218962-a197022b5858?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/Apartments/Bronxie/1.jpeg',
+                    'assets/images/Apartments/Bronxie/2.jpeg',
+                    'assets/images/Apartments/Bronxie/4.jpeg',
+                    'assets/images/Apartments/Bronxie/3.jpeg'
                 ],
                 bedrooms: 24,
                 bathrooms: 24,
@@ -931,11 +825,13 @@ class DesignsPage {
                 title: 'Modern Studio Apartments',
                 category: 'apartments',
                 price: 18000000,
-                priceDisplay: 'KES 18M',
+                priceDisplay: '',
                 images: [
-                    'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1560185127-6ed189bf02f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1556020685-ae41abfc9365?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
+                    'assets/images/Apartments/flats/1.jpg',
+                    'assets/images/Apartments/flats/2.jpg',
+                    'assets/images/Apartments/flats/4.jpg',
+                    'assets/images/Apartments/flats/5.jpg',
+                    'assets/images/Apartments/flats/3.jpg'
                 ],
                 bedrooms: 16,
                 bathrooms: 16,
@@ -954,62 +850,8 @@ class DesignsPage {
                     'Proximity to public transport'
                 ]
             },
-            {
-                id: 'VP-DES-019',
-                title: 'Family Apartment Block',
-                category: 'apartments',
-                price: 32000000,
-                priceDisplay: 'KES 32M',
-                images: [
-                    'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1484154218962-a197022b5858?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
-                ],
-                bedrooms: 18,
-                bathrooms: 18,
-                floors: 5,
-                area: '28000 sqft',
-                plotSize: '0.45 Acres',
-                garage: '25 Cars',
-                description: 'Family-oriented apartment building with larger units and family-friendly amenities. Perfect for growing families seeking community living with privacy.',
-                features: [
-                    '18 family-sized apartments',
-                    'Childrens play area and playground',
-                    'Secure underground parking',
-                    'Pet-friendly policies',
-                    'Community room for events',
-                    'On-site management office',
-                    'Family-oriented amenities'
-                ]
-            },
-            {
-                id: 'VP-DES-020',
-                title: 'Boutique Apartment Building',
-                category: 'apartments',
-                price: 28000000,
-                priceDisplay: 'KES 28M',
-                images: [
-                    'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1560185127-6ed189bf02f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80',
-                    'https://images.unsplash.com/photo-1556020685-ae41abfc9365?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80'
-                ],
-                bedrooms: 12,
-                bathrooms: 12,
-                floors: 4,
-                area: '18000 sqft',
-                plotSize: '0.35 Acres',
-                garage: '18 Cars',
-                description: 'Intimate boutique apartment building offering personalized living experiences. Smaller scale allows for attention to detail and unique architectural character.',
-                features: [
-                    '12 unique apartment designs',
-                    'Boutique scale and intimacy',
-                    'High-end finishes throughout',
-                    'Private balconies or patios',
-                    'Landscaped courtyard garden',
-                    'Secure parking with EV charging',
-                    'Personalized resident services'
-                ]
-            }
+        
+          
         ];
     }
 }
